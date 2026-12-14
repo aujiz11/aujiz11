@@ -4,7 +4,7 @@
 
 👀 I've been passionate about computers and software development since I was 16. I'm particularly interested in understanding how software works under the hood, exploring low-level programming, software architecture, and performance optimization. I also enjoy game development, experimenting with new technologies, and building open-source projects that solve practical problems.
 
-🌱 I'm proficient in C/C++, JavaScript, TypeScript, and Lua.
+🌱 I'm proficient in C/C++, Pawn, JavaScript, TypeScript, and Lua.
 
 ###
 ____
